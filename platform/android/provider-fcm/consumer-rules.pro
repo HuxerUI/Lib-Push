@@ -1,0 +1,2 @@
+-keep class org.huxerui.lib.push.fcm.FcmPushProvider { *; }
+-keep class org.huxerui.lib.push.fcm.HuxerUIFcmMessagingService { *; }

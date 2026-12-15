@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Push Preview
+Exec=example_push
+Icon=example_push
+Categories=Utility;
+Terminal=false
