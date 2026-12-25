@@ -291,7 +291,7 @@ View PillBadge(const std::string& label, const TonePalette& tone) {
       .With(
           Padding(EdgeInsets::Symmetric(10.0F, 4.0F)),
           Background(tone.bg),
-          Border{.color = tone.border, .width = 1.0F},
+          Border(tone.border, 1.0F),
           CornerRadius(999.0F)
       );
 }
@@ -316,7 +316,7 @@ View SectionCard(const ThemeSpec& theme, bool dark, const std::string& title, co
       Spacing(14.0F),
       CrossAlign(CrossAxisAlignment::Stretch),
       Background(theme.colors.surface),
-      Border{.color = border_color, .width = 1.0F},
+      Border(border_color, 1.0F),
       CornerRadius(theme.shapes.large)
   );
 }
@@ -338,7 +338,7 @@ View MetricTile(const ThemeSpec& theme, bool dark, const std::string& label, con
       Spacing(4.0F),
       CrossAlign(CrossAxisAlignment::Start),
       Background(tile_bg),
-      Border{.color = border_color, .width = 1.0F},
+      Border(border_color, 1.0F),
       CornerRadius(theme.shapes.medium),
       Grow()
   );
@@ -449,7 +449,7 @@ View MetricTile(const ThemeSpec& theme, bool dark, const std::string& label, con
                   Spacing(12.0F),
                   CrossAlign(CrossAxisAlignment::Center),
                   Background(dark ? Color::Rgb(255, 255, 255, 0.03F) : theme.colors.background),
-                  Border{.color = subtle_border, .width = 1.0F},
+                  Border(subtle_border, 1.0F),
                   CornerRadius(theme.shapes.medium)
               ));
     }
@@ -491,7 +491,7 @@ View MetricTile(const ThemeSpec& theme, bool dark, const std::string& label, con
                   Spacing(4.0F),
                   CrossAlign(CrossAxisAlignment::Stretch),
                   Background(dark ? Color::Rgb(255, 255, 255, 0.03F) : theme.colors.background),
-                  Border{.color = subtle_border, .width = 1.0F},
+                  Border(subtle_border, 1.0F),
                   CornerRadius(theme.shapes.medium)
               ));
     }
@@ -576,7 +576,7 @@ View MetricTile(const ThemeSpec& theme, bool dark, const std::string& label, con
                 Spacing(6.0F),
                 CrossAlign(CrossAxisAlignment::Stretch),
                 Background(code_bg),
-                Border{.color = subtle_border, .width = 1.0F},
+                Border(subtle_border, 1.0F),
                 CornerRadius(theme.shapes.medium)
             )),
         Row {
